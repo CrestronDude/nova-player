@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://crestrondude.github.io/nova-player/sample/guide.xml"
 #EXTINF:-1 tvg-id="live-test" tvg-name="Live Test" tvg-logo="https://crestrondude.github.io/nova-player/sample/images/live-test.png" group-title="Test channels",Live Test
-https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+https://demo.unified-streaming.com/k8s/live/trunk/live.isml/.m3u8
 #EXTINF:-1 tvg-id="test-pattern" tvg-name="Test Pattern" tvg-logo="https://crestrondude.github.io/nova-player/sample/images/test-pattern.png" group-title="Test channels",Test Pattern
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
 #EXTINF:-1 tvg-id="open-movies-1" tvg-name="Open Movies 1" tvg-logo="https://crestrondude.github.io/nova-player/sample/images/open-movies-1.png" group-title="Open movie channels",Open Movies 1
